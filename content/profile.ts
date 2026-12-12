@@ -16,7 +16,7 @@ export const profile: Profile = {
   location: "New York, USA",
   tagline: "I work on AI safety.",
   bio: [
-    "Hello! I'm a third-year PhD candidate at [Department of Computer and Information Sciences](https://www.fordham.edu/academics/departments/computer-and-information-science/), [Fordham University](https://www.fordham.edu/) ![Fordham](/logos/fordham.png), and a member of the Labratory of Informatics and Data Mining. I am currently advised by [Dr. D. Frank Hsu](https://www.fordham.edu/academics/departments/computer-and-information-science/faculty-and-administration/frank-hsu/).",
+    "Hello! I'm a third-year PhD candidate at [Department of Computer and Information Sciences](https://www.fordham.edu/academics/departments/computer-and-information-science/), [Fordham University](https://www.fordham.edu/) ![Fordham](/logos/fordham.png), and a member of the Laboratory of Informatics and Data Mining. I am currently advised by [Dr. D. Frank Hsu](https://www.fordham.edu/academics/departments/computer-and-information-science/faculty-and-administration/frank-hsu/).",
   ],
   researchInterests: [
     {
