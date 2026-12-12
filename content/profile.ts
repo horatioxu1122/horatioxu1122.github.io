@@ -10,7 +10,7 @@ export const profile: Profile = {
   nickname: undefined, // e.g. "Ray"
   pronunciation: undefined, // e.g. "hoh-RAY-shee-oh"
   nameNote: 'My name is pronounced "JING-yahn shoo", in case you\'d like to call me that.',
-  title: "PhD Student in Computer Science",
+  title: "PhD candidate in Computer Science",
   affiliation: "Fordham University",
   // affiliationLogo: "/logos/fordham.png",
   location: "New York, USA",
