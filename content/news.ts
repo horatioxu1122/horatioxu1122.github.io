@@ -3,6 +3,10 @@ import type { NewsItem } from "./types";
 // EDIT ME — newest first. Inline links allowed as [text](url).
 export const news: NewsItem[] = [
   {
+    date: "2026-12-10",
+    text: "I have passed my Dissertation Proposal Approval Exam today on the topic of "On the Combination of Quantum Computing and Classical Machine Learning Models using Combinatorial Fusion"! Literally next gonna change all my public profile from PhD student to PhD candidate!",
+  },
+  {
     date: "2026-11-18",
     text: "Grateful to receive NSF Access grant! AGI TO THE MOON!",
   },
